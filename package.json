@@ -6,6 +6,8 @@
   "scripts": {
     "test": "cypress run",
     "test:smoke": "cypress run --spec cypress/e2e/ecommerce-smoke.cy.js",
+    "test:categories": "cypress run --spec cypress/e2e/categories.cy.js",
+    "test:brands": "cypress run --spec cypress/e2e/brands.cy.js",
     "cypress:open": "cypress open"
   },
   "keywords": [],
